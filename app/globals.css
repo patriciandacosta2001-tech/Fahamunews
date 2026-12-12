@@ -59,6 +59,7 @@ nav a:last-child { color: var(--press); }
 .art-world { background: linear-gradient(130deg, #55493c, #c1a782); }
 .art-politics { background: linear-gradient(130deg, #292521, #a13b39); }
 .art-sport { background: linear-gradient(130deg, #3f5439, #8faf72); }
+.art-health { background: linear-gradient(130deg, #315b58, #79a8a0); }
 .meta { display: flex; flex-wrap: wrap; gap: 10px 18px; color: var(--muted); font-size: 10px; font-weight: 800; letter-spacing: .11em; text-transform: uppercase; }
 .meta span:first-child { color: var(--press); }
 .story-copy { padding-top: 20px; }

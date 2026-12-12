@@ -16,7 +16,8 @@ export default config({
         category: fields.select({ label: "Category", options: [
           { label: "World", value: "World" }, { label: "Technology", value: "Technology" },
           { label: "Culture", value: "Culture" }, { label: "Environment", value: "Environment" },
-          { label: "Politics", value: "Politics" }, { label: "Sport", value: "Sport" }
+          { label: "Politics", value: "Politics" }, { label: "Sport", value: "Sport" },
+          { label: "Health", value: "Health" }
         ], defaultValue: "World" }),
         date: fields.date({ label: "Publication date" }),
         author: fields.text({ label: "Author" }),
