@@ -1,3 +1,7 @@
 import type { NextConfig } from "next";
-const nextConfig: NextConfig = {};
+const nextConfig: NextConfig = {
+  outputFileTracingIncludes: {
+    "/*": ["./content/articles/**/*.mdoc"],
+  },
+};
 export default nextConfig;
