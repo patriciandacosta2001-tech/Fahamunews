@@ -25,10 +25,10 @@ export default function NewsletterPopup() {
     onClose={rememberClose} onClick={event => { if (event.target === event.currentTarget) event.currentTarget.close(); }}>
     <div className="brief-dialog-content">
       <button className="brief-close" type="button" aria-label="Close newsletter invitation" onClick={() => dialog.current?.close()}>×</button>
-      <span className="eyebrow">THE FAHAMU BRIEF</span>
+      <span className="eyebrow">THE FAHUMU LETTER</span>
       <h2 id="brief-popup-title">Africa in focus.<br/><em>In your inbox.</em></h2>
-      <p id="brief-popup-description">Get African news and context that matter. Request your place on the Fahamu Brief by email.</p>
-      <a className="newsletter-action" href={`mailto:newsfahumu@gmail.com?subject=${encodeURIComponent("Fahamu Brief subscription")}&body=${encodeURIComponent("Please add me to the Fahamu Brief newsletter. My email address is the address I am writing from.")}`} onClick={() => dialog.current?.close()}>Request email signup ↗</a>
+      <p id="brief-popup-description">Get African news and context that matter. Request your place on The Fahumu Letter by email.</p>
+      <a className="newsletter-action" href={`mailto:newsfahumu@gmail.com?subject=${encodeURIComponent("The Fahumu Letter subscription")}&body=${encodeURIComponent("Please add me to The Fahumu Letter newsletter. My email address is the address I am writing from.")}`} onClick={() => dialog.current?.close()}>Request email signup ↗</a>
       <button className="brief-later" type="button" onClick={() => dialog.current?.close()}>Maybe later</button>
       <small>Send a request from your email app. You can unsubscribe at any time.</small>
     </div>
