@@ -159,3 +159,15 @@ nav a:last-child { color: var(--press); }
 .newsletter-action { display: inline-block; padding: 14px 18px; background: var(--press); color: white; font-size: 13px; font-weight: 700; }
 .newsletter-action:hover { color: white; background: var(--signal); }
 .newsletter-feed { display: inline-block; margin-top: 16px; font-size: 13px; font-weight: 700; text-decoration: underline; }
+
+.brief-dialog { width: min(460px, calc(100% - 32px)); max-height: calc(100% - 32px); padding: 0; border: 0; border-top: 5px solid var(--press); background: var(--paper); color: var(--ink); box-shadow: 0 18px 70px #17151340; }
+.brief-dialog::backdrop { background: #17151388; }
+.brief-dialog-content { position: relative; padding: 38px; }
+.brief-dialog h2 { margin: 15px 0; font: 600 clamp(34px, 6vw, 46px)/1.08 var(--serif); letter-spacing: -.04em; }
+.brief-dialog h2 em { color: var(--press); font-weight: 500; }
+.brief-dialog p { color: var(--muted); line-height: 1.65; }
+.brief-close { position: absolute; top: 10px; right: 12px; border: 0; background: transparent; color: var(--ink); font-size: 26px; cursor: pointer; }
+.brief-later { border: 0; background: transparent; color: var(--muted); padding: 12px; font: 600 13px var(--sans); cursor: pointer; }
+.brief-dialog small { display: block; margin-top: 16px; color: var(--muted); line-height: 1.5; }
+.brief-dialog button:focus-visible { outline: 3px solid var(--signal); }
+@media (max-width: 500px) { .brief-dialog-content { padding: 30px 24px; } }
