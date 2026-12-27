@@ -40,3 +40,7 @@ Publishing through GitHub updates the content files and triggers a Vercel deploy
 The three included sample stories and all people, places, events, and quotations in them are fictional. They are demonstration content, not reporting.
 
 New news articles are original summaries and explainers. Each includes links to the reporting or official records used, so readers can check the source material.
+
+## Following Fahamu News
+
+The RSS feed is available at /feed.xml without an account. Temporary manual email requests go to newsfahumu@gmail.com. The email request link is available through 15 January 2027 (Brussels time). Readers send the request using their own mail app. The editor must manage requests, consent and unsubscribes and send issues manually. No addresses are stored by the website.
